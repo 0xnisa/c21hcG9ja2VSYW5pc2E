@@ -12,43 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Ranisa =====
-[1]Ranisa      |09:05:36 | 30-12-2026| login OK @ranisalestari | score=5110 rank=808
-[1]Ranisa      |09:05:36 | 30-12-2026| serverTime=2026-12-30T09:05:36.000Z local=2026-12-30T09:05:36.579Z
+[1]Ranisa      |09:03:29 | 31-12-2026| login OK @ranisalestari | score=5180 rank=777
+[1]Ranisa      |09:03:29 | 31-12-2026| serverTime=2026-12-31T09:03:29.000Z local=2026-12-31T09:03:29.721Z
 --> [1]Ranisa menjalankan: Claim Daily
-[1]Ranisa      |09:05:41 | 30-12-2026| daily: OK +10 poin score=5120
+[1]Ranisa      |09:03:30 | 31-12-2026| daily: OK +10 poin score=5190
 --> [1]Ranisa menjalankan: Auto All Tasks (5 pending)
-[1]Ranisa      |09:05:42 | 30-12-2026| [1/5] be7ac4e7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/ranisalestari/status/2138199300848519794
-[1]Ranisa      |09:05:42 | 30-12-2026| delay 10s...
-[1]Ranisa      |09:05:53 | 30-12-2026| [2/5] b95dcff5 (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565
-[1]Ranisa      |09:05:53 | 30-12-2026| delay 10s...
-[1]Ranisa      |09:06:05 | 30-12-2026| [3/5] 6ad47d7e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/ranisalestari/status/2138199504619782995
-[1]Ranisa      |09:06:05 | 30-12-2026| delay 10s...
-[1]Ranisa      |09:06:16 | 30-12-2026| [4/5] a6aa50c6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":20,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/ranisalestari/status/2138199408661482584
-[1]Ranisa      |09:06:16 | 30-12-2026| delay 10s...
-[1]Ranisa      |09:06:27 | 30-12-2026| [5/5] 6c65a8ab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/ranisalestari/status/2138199450962069612
-[1]Ranisa      |09:06:27 | 30-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Ranisa      |09:06:28 | 30-12-2026| [1/1] be7ac4e7 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138152786185658 | proof=https://x.com/ranisalestari/status/2138199636148719879
+[1]Ranisa      |09:03:32 | 31-12-2026| [1/5] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranisalestari/status/2138561296108182006
+[1]Ranisa      |09:03:32 | 31-12-2026| delay 10s...
+[1]Ranisa      |09:03:43 | 31-12-2026| [2/5] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranisalestari/status/2138561297507430588
+[1]Ranisa      |09:03:43 | 31-12-2026| delay 10s...
+[1]Ranisa      |09:03:54 | 31-12-2026| [3/5] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranisalestari/status/2138561232610388991
+[1]Ranisa      |09:03:54 | 31-12-2026| delay 10s...
+[1]Ranisa      |09:04:06 | 31-12-2026| [4/5] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranisalestari/status/2138561434778869282
+[1]Ranisa      |09:04:06 | 31-12-2026| delay 10s...
+[1]Ranisa      |09:04:17 | 31-12-2026| [5/5] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranisalestari/status/2138561458242597888
+[1]Ranisa      |09:04:17 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Ranisa      |09:04:18 | 31-12-2026| [1/1] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138517313716678 | proof=https://x.com/ranisalestari/status/2138561559872969239
 --> [1]Ranisa menjalankan: Watch Anime
-[1]Ranisa      |09:06:28 | 30-12-2026| watch: semua video sudah completed
+[1]Ranisa      |09:04:19 | 31-12-2026| watch: semua video sudah completed
 --> [1]Ranisa menjalankan: Read Article
-[1]Ranisa      |09:06:29 | 30-12-2026| news: 38/38 artikel selesai dibaca
-[1]Ranisa      |09:06:29 | 30-12-2026| mint eligibility: {"userId":"1707472772480565248","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Ranisa      |09:06:29 | 30-12-2026| news: semua artikel sudah dibaca
+[1]Ranisa      |09:04:19 | 31-12-2026| news: 38/38 artikel selesai dibaca
+[1]Ranisa      |09:04:20 | 31-12-2026| mint eligibility: {"userId":"1707472772480565248","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Ranisa      |09:04:20 | 31-12-2026| news: semua artikel sudah dibaca
 --> [1]Ranisa menjalankan: Quiz Anime
 --> [1]Ranisa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Ranisa      |09:06:30 | 30-12-2026| music: kedua misi sudah tercapai, stop
-[1]Ranisa      |09:06:30 | 30-12-2026| mission music-listens-10: sudah diklaim
-[1]Ranisa      |09:06:30 | 30-12-2026| mission music-minutes-30: sudah diklaim
-[1]Ranisa      |09:06:30 | 30-12-2026| mission anime-completed-3: sudah diklaim
+[1]Ranisa      |09:04:21 | 31-12-2026| music: kedua misi sudah tercapai, stop
+[1]Ranisa      |09:04:21 | 31-12-2026| mission music-listens-10: sudah diklaim
+[1]Ranisa      |09:04:21 | 31-12-2026| mission music-minutes-30: sudah diklaim
+[1]Ranisa      |09:04:21 | 31-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Ranisa menjalankan: Claim Missions
-[1]Ranisa      |09:06:31 | 30-12-2026| mission music-listens-10: sudah diklaim
-[1]Ranisa      |09:06:31 | 30-12-2026| mission music-minutes-30: sudah diklaim
-[1]Ranisa      |09:06:31 | 30-12-2026| mission anime-completed-3: sudah diklaim
+[1]Ranisa      |09:04:21 | 31-12-2026| mission music-listens-10: sudah diklaim
+[1]Ranisa      |09:04:21 | 31-12-2026| mission music-minutes-30: sudah diklaim
+[1]Ranisa      |09:04:21 | 31-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Ranisa menjalankan: Check Eligibility
 
 --- eligibility [1]Ranisa ---
-  @ranisalestari | score=5110 rank=808
-  tasks    [###-----------------] 1/6
+  @ranisalestari | score=5180 rank=777
+  tasks    [##########----------] 5/10
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Ranisa menjalankan: Read Manga
-[1]Ranisa      |09:06:33 | 30-12-2026| manga: 0/13 chapter belum completed
+[1]Ranisa      |09:04:23 | 31-12-2026| manga: 0/13 chapter belum completed
 --> [1]Ranisa menjalankan: Get Gift
-[1]Ranisa      |09:06:34 | 30-12-2026| gift: 3/12 belum diterima
-[1]Ranisa      |09:06:34 | 30-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Ranisa      |09:06:37 | 30-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Ranisa      |09:06:39 | 30-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ranisa      |09:04:25 | 31-12-2026| gift: 3/12 belum diterima
+[1]Ranisa      |09:04:25 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ranisa      |09:04:28 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ranisa      |09:04:30 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Ranisa menjalankan: Setup Profile
-[1]Ranisa      |09:06:42 | 30-12-2026| profile: bio="https://x.com/ranisalestari" fav=kagura rewardAt=1791685651
-[1]Ranisa      |09:06:42 | 30-12-2026| profile: bonus sudah diklaim, skip
+[1]Ranisa      |09:04:32 | 31-12-2026| profile: bio="https://x.com/ranisalestari" fav=kagura rewardAt=1791685651
+[1]Ranisa      |09:04:32 | 31-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Ranisa menjalankan: Bind Wallet
-[1]Ranisa      |09:06:42 | 30-12-2026| wallet: sudah terikat FKWPxpmDPu... (solana)
+[1]Ranisa      |09:04:33 | 31-12-2026| wallet: sudah terikat FKWPxpmDPu... (solana)
 
 == RINGKASAN ==
 - Ranisa: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
